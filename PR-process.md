@@ -1,0 +1,2 @@
+- when adding or updating an API endpoint, update the postman collection to capture the new functionality
+- when making DB changes to a collection or when development requires that you seed the DB with new data, do an export and include the export in the PR
