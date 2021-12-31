@@ -1,1 +1,1 @@
-Note: Xcode is needed to build for iOS
+Note: Xcode is needed for iOS builds
